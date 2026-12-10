@@ -1,0 +1,16 @@
+
+
+.carousel-inner {
+    width: 100%;
+    height: 500px; /* Altura fija para todo el carrusel */
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-inner img {
+    max-height: 100%;
+    max-width: 100%;
+    margin: auto;
+    display: block;
+    object-position: center; /* Asegura que la imagen esté centrada */
+}

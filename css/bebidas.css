@@ -1,0 +1,9 @@
+article img {
+    margin-top: 20px;
+    margin-left: 10%;
+    width: 300px !important;
+    height: 300px !important;
+    transform-origin: center;
+    transform: scale(var(--img-scale));
+    transition: transform 0.4s ease-in-out;
+  }

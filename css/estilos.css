@@ -1,0 +1,397 @@
+*{
+    margin: 0;
+    scroll-behavior: smooth;
+}
+/* lineas 15 a 40 index.html*/
+header{
+    width: 100%;
+    height: 100px;
+    background-color: #000000;
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 1px 10px rgba(0,0,0,0.4);
+}
+
+
+/* lineas 18 a 37 index.html*/
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* lineas 20 a 24 index.html*/
+
+.logo{
+    float: left;
+    line-height: 40px;
+    margin-top: 0px;
+}
+
+
+/* lineas 26 a 34 index.html*/
+
+.nav{
+    float: right;
+    line-height: 80px;
+}
+
+/* lineas 28 a 32 index.html*/
+
+.nav a{
+    color: #dfff;
+    text-decoration: none;
+    display: inline-block;
+
+    padding: 10px 15px;
+
+    font-size: 20px;
+    transition: all 500ms ease;
+    -webkit-transition: all 1s ease;
+    -moz-transition: all 500ms ease;
+    -ms-transition: all 500ms ease;
+    -o-transition: all 500ms ease;
+    border-bottom: 4px solid transparent;
+}
+
+/* lineas 28 a 32 index.html*/
+.nav a:hover{
+    color: red;
+    border-bottom: 4px solid red;
+}
+
+.horariotexto{
+    font-size: 30px;
+}
+/* lineas 45 a 77 index.html*/
+
+.local {
+    background-image: url('/img/local2.jpg'); /* Ajusta la ruta de la imagen */
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* La altura puede ajustarse según lo que desees */
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* lineas 47 a 74 index.html*/
+
+.local .content {
+    width: 80%; /* Ajusta el ancho del contenido según sea necesario */
+    text-align: center; /* Centra el título */
+    color: white;
+}
+
+/* linea 51  index.html*/
+
+.titulo {
+    margin-bottom: 20px;
+    font-size: 3em;
+}
+
+
+
+
+
+/* lineas 53 a 73 index.html*/
+
+.local .local1, .local .local2 {
+    display: inline-block;
+    width: 44%; /* Ajusta el ancho de las columnas */
+    margin: 10px;
+}
+
+
+/* lineas 53 a 73 index.html*/
+
+.local .local1 {
+    float: left;
+}
+
+/* lineas 53 a 73 index.html*/
+
+.local .local2 {
+    float: right;
+}
+
+/* lineas 59 y 70 index.html*/
+.reserva {
+    display: inline-block;
+    font-size: 30px;
+    margin-top: 10px;
+    padding: 20px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;   
+    border-bottom: 3px solid red;
+}
+
+
+h1 {
+    font-size: 2.5em;
+}
+
+
+
+
+/* lineas 87  index.html*/
+.nav-menu{
+    text-align: center;
+    line-height: 100px;
+}
+/* lineas 87  index.html*/
+
+.nav-menu a{
+    color: black;
+    text-decoration: none;
+    padding: 10px 15px;
+    line-height: normal;
+    font-size: 30px;
+    transition: all 500ms ease;
+    border-bottom: 4px solid transparent;
+}
+/* lineas 88 a 94  index.html*/
+.nav-menu a:hover{
+    color: red;
+    border-bottom: 4px solid red;
+}
+
+/* lineas 101  index.html*/
+.menu-titulo{
+    text-align: center;
+    font-size: 60px;
+    font-size: 60px;
+    color: red;
+}
+
+/* lineas 105  index.html*/
+.comida-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que los cuadros pasen a la siguiente fila si no hay espacio */
+    gap: 50px; /* Espacio entre los cuadros */
+}
+
+/* lineas 108  index.html*/
+.comida {
+    border: 3px solid rgb(203, 203, 203);
+    padding: 20px;
+    width: calc(35% - 0px);
+    /*Cadacuadroocupael50%delcontenedor,restandoelespaciodelgap*/box-sizing: border-box;
+    margin-left: 90px;
+    margin-right: 90px;
+    border-radius:5% ;
+    -webkit-border-radius:5% ;
+    -moz-border-radius:5% ;
+    -ms-border-radius:5% ;
+    -o-border-radius:5% ;
+    transition: all .5s ease;
+    -webkit-transition: all .5s ease;
+    -moz-transition: all .5s ease;
+    -ms-transition: all .5s ease;
+    -o-transition: all .5s ease;
+}
+.comida:hover{
+    border: 3px solid red;
+}
+
+/* lineas 110  index.html*/
+.comida h1 {
+    margin: 0;
+    font-size: 30px;
+    text-align: center;
+}
+
+
+/* lineas 112  index.html*/
+.comida p {
+    font-size: 20px;
+    text-align: justify;
+    margin: 20px;
+}
+
+/* lineas 119  index.html*/
+
+
+
+/* lineas 119  index.html*/
+.img-tacos{
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    background-color: rgba(50,50,50,50)
+}
+
+/* lineas 223  index.html*/
+
+.menu-titulo-sopa{
+    text-align: center;
+    padding-top: 200px;
+    font-size: 60px;
+    color: red;
+}
+
+/* lineas 323  index.html*/
+
+.menu-titulo-botana{
+    text-align: center;
+    padding-top: 200px;
+    font-size: 60px;
+    color: red;
+}
+/* lineas 535  index.html*/
+
+.menu-titulo-postre{
+    text-align: center;
+    padding-top: 200px;
+    font-size: 60px;
+    color: red;
+}
+.menu-titulo-extras{
+    text-align: center;
+    padding-top: 200px;
+    font-size: 60px;
+    color: red;
+}
+.menu-titulo-cortes{
+    text-align: center;
+    padding-top: 200px;
+    color: red;
+    font-size: 60px;
+}
+
+
+.centrar{
+    text-align: center !important;
+}
+.text-izq{
+    text-align: end !important;
+}´
+.text-der{
+    text-align: start !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.fixed {
+    position: fixed; /* Mantiene el nav-menu fijo */
+    top: 100px; /* Justo debajo del header */
+    width: 100%; /* Asegúrate de que ocupe todo el ancho */
+    z-index: 10; /* Mantiene el nav-menu por encima de otros elementos */
+    background-color: #ffffff; /* Fondo para el nav-menu */
+    box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.4); /* Sombra para el nav-menu */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+article {
+    --img-scale: 1.001;
+    --title-color: black;
+    --link-icon-translate: -20px;
+    --link-icon-opacity: 0;
+    position: relative;
+    border-radius: 16px;
+    box-shadow: none;
+    background: #ebebeb;
+    transform-origin: center;
+    transition: all 0.4s ease-in-out;
+    overflow: hidden;
+  }
+
+  
+  /* basic article elements styling */
+  article h2 {
+    margin: 0 0 18px 0;
+    font-family: "Bebas Neue", cursive;
+    font-size: 1.9rem;
+    letter-spacing: 0.06em;
+    color: var(--title-color);
+    transition: color 0.3s ease-out;
+  }
+  
+  
+.precio {
+    font-size: 30px !important;
+    text-align: center !important;
+    color: green;
+}
+  article img {
+    max-width: 100%;
+    transform-origin: center;
+    transform: scale(var(--img-scale));
+    transition: transform 0.4s ease-in-out;
+  }
+  
+  .articles {
+    display: grid;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 24px;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+  }
+  
+  @media screen and (max-width: 960px) {
+ 
+.nav-menu a{
+    font-size: 18px;
+}
+.fixed {
+    position: fixed; /* Mantiene el nav-menu fijo */
+    top: 100px; /* Justo debajo del header */
+    width: 100%; /* Asegúrate de que ocupe todo el ancho */
+    z-index: 10; /* Mantiene el nav-menu por encima de otros elementos */
+    background-color: #ffffff; /* Fondo para el nav-menu */
+    box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.4); /* Sombra para el nav-menu */
+}
+
+.nav-menu{
+    text-align: center;
+    line-height: 35px;
+}
+
+  }
+  
+  @container card (min-width: 380px) {
+
+.nav-menu a{
+    font-size: 2px;
+}
+
+  }
+  
+  .sr-only:not(:focus):not(:active) {
+    clip: rect(0 0 0 0); 
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap; 
+    width: 1px;
+  }
